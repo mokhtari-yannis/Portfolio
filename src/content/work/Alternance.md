@@ -97,3 +97,5 @@ target="_blank">Import/Export des listes d'adresses via l'interface web de l'imp
  > ### Autres documentations
 - <a href="../../assets/documentation/Entreprise/[MATERIEL] - Changement de PC.pdf"
 target="_blank">Documentation sur le changement de PC pour les utilisateurs</a>
+- <a href="../../assets/documentation/Entreprise/[MATERIEL] - Assistance Utilisateurs.pdf"
+target="_blank">Documentation sur l'assistance aux utilisateurs</a>
