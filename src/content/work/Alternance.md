@@ -29,12 +29,12 @@ En stage et en alternance, j’ai été amené à utiliser l’Active Directory 
 target="_blank">Document sur création d'un nouvel utilisateur</a>
 -->
 
-- <a href="../../assets/documentation/Entreprise/[ACTIVE DIRECTORY] - Création GPO déploiement de logiciels.pdf"
-target="_blank">Implantation d'une GPO (Group Policy Object)</a> 
-<!--
-- <a href="../../assets/.pdf"
-target="_blank">Document sur réinitialisation d'un mot de passe</a>
--->
+- <a href="../../assets/documentation/Entreprise/[ACTIVE DIRECTORY] - Implantation d'une GPO logiciel.pdf"
+target="_blank">Implantation d'une GPO logiciel (Group Policy Object)</a> 
+
+- <a href="../../assets/documentation/Entreprise/[ACTIVE DIRECTORY] - Gestion Utilisateurs AD.pdf"
+target="_blank">Gestion des utilisateurs dans l’Active Directory </a>
+
 
 > ### GLPI
 <img
@@ -96,6 +96,6 @@ target="_blank">Import/Export des listes d'adresses via l'interface web de l'imp
 
  > ### Autres documentations
 - <a href="../../assets/documentation/Entreprise/[MATERIEL] - Changement de PC.pdf"
-target="_blank">Documentation sur le changement de PC pour les utilisateurs</a>
+target="_blank">Changement de PC pour les utilisateurs</a>
 - <a href="../../assets/documentation/Entreprise/[MATERIEL] - Assistance Utilisateurs.pdf"
-target="_blank">Documentation sur l'assistance aux utilisateurs</a>
+target="_blank">Assistance aux utilisateurs</a>
