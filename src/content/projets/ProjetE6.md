@@ -1,13 +1,13 @@
 ---
-title: Projet E5
+title: Projet E6
 publishDate: 2024-02-02
-img: ../../assets/e5.webp
-img_alt: E5
+img: ../../assets/e6.webp
+img_alt: E6
 description: |
-  Voici, les services que j'ai mis en place dans cette infrastructure pour l'épreuvre E5.
+  Voici, les services que j'ai mis en place dans cette infrastructure pour l'épreuvre E6.
   
 ---
-L'épreuve E5 du BTS SIO, options SISR et SLAM, est un projet réalisé en groupe qui consiste à concevoir, mettre en place et optimiser une solution informatique répondant aux besoins d'une entreprise.
+L'épreuve E6 du BTS SIO, options SISR et SLAM, est un projet réalisé en groupe qui consiste à concevoir, mettre en place et optimiser une solution informatique répondant aux besoins d'une entreprise.
 
 Dans ce cadre, en tant qu'étudiant en SISR, j'ai participé à la mise en place de services tels que GLPI (gestion des ressources informatiques et du support technique) et iRedMail (solution de messagerie sécurisée) dans un serveur sous ProxMox.
 

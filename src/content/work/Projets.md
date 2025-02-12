@@ -8,7 +8,7 @@ description: |
 tags:
   - AP1
   - AP2
-  - E5
+  - E6
   
 ---
 > ### AP1
@@ -39,13 +39,13 @@ En savoir plus
 <br>
 
 
-> ### Projet E5
-<a href="projete5">
+> ### Projet E6
+<a href="projete6">
 <img
 					width="1553"
 					height="873"
-					src="../../assets/e5.webp"
-					alt="projet E5"
+					src="../../assets/e6.webp"
+					alt="projet E6"
 				/>
 En savoir plus
 </a>
