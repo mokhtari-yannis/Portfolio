@@ -19,7 +19,7 @@ tags:
 					alt="AP1
 					"
 				/>
-- <a href="../../../assets/documentation/AP-1.pdf"
+- <a href="../../assets/documentation/AP-1.pdf"
 target="_blank">Documentation sur l'Entreprise Fictive</a>
 
 <br>
@@ -31,7 +31,7 @@ target="_blank">Documentation sur l'Entreprise Fictive</a>
 					src="../../assets/AP2.webp"
 					alt="AP2"
 				/>
-- <a href="../../../assets/documentation/AP-2 - BTS SIO.pdf"
+- <a href="../../assets/documentation/AP-2 - BTS SIO.pdf"
 target="_blank">Documentation sur la réponse aux problématiques M2L</a>
 
 <br>
