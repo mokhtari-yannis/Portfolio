@@ -96,16 +96,8 @@ target="_blank">GLPI</a></b> est un software libre de gestion des services infor
 (Source : <b><a href="https://fr.wikipedia.org/wiki/Gestionnaire_Libre_de_Parc_Informatique"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../../assets/documentation/[DEBIAN12] - Installation_Debian_12.pdf"
-target="_blank">Installation d'un serveur Debian 12</a>
-- <a href="../../../assets/documentation/[DEBIAN12] - Changement_Adresse_IP.pdf"
-target="_blank">Changement d'adresse IP</a>
-- <a href="../../../assets/documentation/[GLPI] - Installation_GLPI.pdf"
-target="_blank">Installation de GLPI</a>
-- <a href="../../../assets/documentation/[GLPI] - Erreurs_Sécurité.pdf"
-target="_blank">Correction des Erreurs de Sécurité de GLPI</a>
-- <a href="../../../assets/documentation/[GLPI] - Installation_FusionInventory.pdf"
-target="_blank">Installation de l'agent FusionInventory</a>
+- <a href="../../../assets/documentation/[GLPI] - Installation et configuration.pdf"
+target="_blank">Installation et configuration d’un outil d’inventaire et ticketing (GLPI)</a>
 
 > ### iRedMail
 <img
@@ -122,11 +114,7 @@ target="_blank">iRedMail</a></b> est une solution open source complète de gesti
 (Source : <b><a href="https://support-port25.com/webmail/iredmail.php#:~:text=iRedMail%20est%20une%20solution%20open,leurs%20propres%20serveurs%20de%20messagerie."
 target="_blank">Support-port25</a></b>)
 
-- <a href="../../../assets/documentation/[UBUNTU] - Installation_Ubuntu_Serveur.pdf"
-target="_blank">Installation d'un serveur Ubuntu 24.04.1 LTS</a>
-- <a href="../../../assets/documentation/[UBUNTU] - Installation_Interface_Graphique.pdf"
-target="_blank">Installation de l'interface graphique sur un serveur Ubuntu </a>
-- <a href="../../../assets/documentation/[iRedMail] - Installation_iRedMail.pdf"
-target="_blank">Installation de iRedMail sur Ubuntu 24.04.1 LTS</a>
+- <a href="../../../assets/documentation/[iRedMail] - Installation d'un serveur mail.pdf"
+target="_blank">Installation d'un serveur mail (iRedMail)</a>
 
 
