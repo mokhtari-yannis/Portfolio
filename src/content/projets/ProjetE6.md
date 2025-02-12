@@ -114,7 +114,7 @@ target="_blank">iRedMail</a></b> est une solution open source complète de gesti
 (Source : <b><a href="https://support-port25.com/webmail/iredmail.php#:~:text=iRedMail%20est%20une%20solution%20open,leurs%20propres%20serveurs%20de%20messagerie."
 target="_blank">Support-port25</a></b>)
 
-- <a href="../../../assets/documentation/[iRedMail] - Installation d'un serveur mail.pdf"
-target="_blank">Installation d'un serveur mail (iRedMail)</a>
+- <a href="../../../assets/documentation/[iRedMail] - Installation et configuration d'un serveur mail.pdf"
+target="_blank">Installation et configuration d'un serveur mail (IredMail)</a>
 
 
