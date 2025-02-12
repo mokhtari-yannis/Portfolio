@@ -56,11 +56,11 @@ J'ai été amené à la configuration du logiciel lors de mon stage de la premi�
 Voici les documentations de mes réalisations sur GLPI :
 
 - <a href="../../assets/documentation/Entreprise/[GLPI] - Mise à jour.pdf"
-target="_blank">Mettre à jour le logiciel GLPI</a> 
+target="_blank">Mise à jour de GLPI vers la version la plus récente</a> 
 - <a href="../../assets/documentation/Entreprise/[GLPI] - Configuration du profil.pdf"
-target="_blank">Configuration du profil sur GLPI</a>
+target="_blank">Configuration du profil</a>
 - <a href="../../assets/documentation/Entreprise/[GLPI] - Cron.pdf"
-target="_blank">Création d'un cron pour les actions automatiques sur GLPI</a>
+target="_blank">Création d'un cron pour les actions automatiques GLPI </a>
 
 > ### PuTTY
 <img
@@ -96,6 +96,6 @@ target="_blank">Import/Export des listes d'adresses via l'interface web de l'imp
 
  > ### Autres documentations
 - <a href="../../assets/documentation/Entreprise/[MATERIEL] - Changement de PC.pdf"
-target="_blank">Changement de PC pour les utilisateurs</a>
+target="_blank">Installation et configurations de postes pour les utilisateurs</a>
 - <a href="../../assets/documentation/Entreprise/[MATERIEL] - Assistance Utilisateurs.pdf"
 target="_blank">Assistance aux utilisateurs</a>
