@@ -12,7 +12,6 @@ tags:
   
 ---
 > ### AP1
-<a href="ap1">
 <img
 					width="1553"
 					height="873"
@@ -20,21 +19,20 @@ tags:
 					alt="AP1
 					"
 				/>
-En savoir plus
-</a>
+- <a href="../../../assets/documentation/AP-1.pdf"
+target="_blank">Documentation sur l'Entreprise Fictive</a>
 
 <br>
 
 > ### AP2
-<a href="ap2">
 <img
 					width="1553"
 					height="873"
 					src="../../assets/AP2.webp"
 					alt="AP2"
 				/>
-En savoir plus
-</a>
+- <a href="../../../assets/documentation/AP-2 - BTS SIO.pdf"
+target="_blank">Documentation sur la réponse aux problématiques M2L</a>
 
 <br>
 
