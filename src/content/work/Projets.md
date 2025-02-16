@@ -48,7 +48,3 @@ target="_blank">Documentation sur la réponse aux problématiques M2L</a>
 En savoir plus
 </a>
 
-> ### Autres documentations
-- <a href="../../assets/documentation/[WINDOWS] - Installation_Windows10.pdf"
-target="_blank">Installation d'un Windows 10</a>
-

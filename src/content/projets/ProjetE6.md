@@ -40,8 +40,8 @@ target="_blank">Proxmox Virtual Environnement</a></b> est une plateforme de virt
 (Source : <b><a href="https://fr.wikipedia.org/wiki/Proxmox_Virtual_Environnement"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../../assets/documentation/[PROXMOX] - Installation.pdf"
-target="_blank">Installation de Proxmox</a>
+- <a href="../../../assets/documentation/Installation et configuration d’un hyperviseur virtualisé avec Proxmox VE 8.2.pdf"
+target="_blank">Installation et configuration d’un hyperviseur virtualisé avec Proxmox VE 8.2</a>
 
 <!--
 > ### Windows Serveur
@@ -96,7 +96,7 @@ target="_blank">GLPI</a></b> est un software libre de gestion des services infor
 (Source : <b><a href="https://fr.wikipedia.org/wiki/Gestionnaire_Libre_de_Parc_Informatique"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../../assets/documentation/[GLPI] - Installation et configuration d’un outil d’inventaire et ticketing.pdf"
+- <a href="../../../assets/documentation/Installation et configuration d’un outil d’inventaire et ticketing (GLPI).pdf"
 target="_blank">Installation et configuration d’un outil d’inventaire et ticketing (GLPI)</a>
 
 > ### iRedMail
@@ -114,7 +114,7 @@ target="_blank">iRedMail</a></b> est une solution open source complète de gesti
 (Source : <b><a href="https://support-port25.com/webmail/iredmail.php#:~:text=iRedMail%20est%20une%20solution%20open,leurs%20propres%20serveurs%20de%20messagerie."
 target="_blank">Support-port25</a></b>)
 
-- <a href="../../../assets/documentation/[iRedMail] - Installation et configuration d'un serveur mail.pdf"
+- <a href="../../../assets/documentation/Installation et configuration d’un serveur mail (IredMail).pdf"
 target="_blank">Installation et configuration d'un serveur mail (IredMail)</a>
 
 
