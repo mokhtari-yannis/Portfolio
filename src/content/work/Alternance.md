@@ -29,11 +29,11 @@ En stage et en alternance, j’ai été amené à utiliser l’Active Directory 
 target="_blank">Document sur création d'un nouvel utilisateur</a>
 -->
 
-- <a href="../../assets/documentation/Entreprise/[ACTIVE DIRECTORY] - Implantation d'une GPO logiciel.pdf"
-target="_blank">Implantation d'une GPO logiciel (Group Policy Object)</a> 
+- <a href="../../assets/documentation/Entreprise/Déploiement automatisé de logiciels via GPO (Group Policy Object).pdf"
+target="_blank">Déploiement automatisé de logiciels via GPO (Group Policy Object)</a> 
 
-- <a href="../../assets/documentation/Entreprise/[ACTIVE DIRECTORY] - Gestion Utilisateurs AD.pdf"
-target="_blank">Gestion des utilisateurs dans l’Active Directory </a>
+- <a href="../../assets/documentation/Entreprise/Administration et gestion des comptes utilisateurs dans Active Directory.pdf"
+target="_blank">Administration et gestion des comptes utilisateurs dans Active Directory</a>
 
 
 > ### GLPI
@@ -55,12 +55,8 @@ J'ai été amené à la configuration du logiciel lors de mon stage de la premi�
 
 Voici les documentations de mes réalisations sur GLPI :
 
-- <a href="../../assets/documentation/Entreprise/[GLPI] - Mise à jour.pdf"
-target="_blank">Mise à jour de GLPI vers la version la plus récente</a> 
-- <a href="../../assets/documentation/Entreprise/[GLPI] - Configuration du profil.pdf"
-target="_blank">Configuration du profil</a>
-- <a href="../../assets/documentation/Entreprise/[GLPI] - Cron.pdf"
-target="_blank">Création d'un cron pour les actions automatiques GLPI </a>
+- <a href="../../assets/documentation/Entreprise/Mise à Jour et Configuration de GLPI avec automatisation via cron.pdf"
+target="_blank">Mise à Jour et Configuration de GLPI avec automatisation via cron</a> 
 
 > ### PuTTY
 <img
@@ -75,7 +71,7 @@ PuTTY est un émulateur de terminal doublé d'un client pour les protocoles SSH,
 (Source : <b><a href="https://fr.wikipedia.org/wiki/PuTTY"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../assets/documentation/Entreprise/[MATERIEL] - Installation et brassage des prise RJ45.pdf"
+- <a href="../../assets/documentation/Entreprise/Installation et brassage des prises RJ45.pdf"
 target="_blank">Installation et brassage des prises RJ45</a>
 
 > ### Canon
@@ -91,11 +87,11 @@ Canon Inc, fondée en 1937, est une entreprise japonaise spécialisée dans l'im
 (Source : <b><a href="hhttps://fr.wikipedia.org/wiki/Canon_(entreprise)"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../assets/documentation/Entreprise/[IMPRIMANTE] - Exportation et Importation des listes d'adresses.pdf"
-target="_blank">Import/Export des listes d'adresses via l'interface web de l'imprimante</a>
+- <a href="../../assets/documentation/Entreprise/Administration et gestion des configurations des imprimantes réseau.pdf"
+target="_blank">Administration et gestion des configurations des imprimantes réseau</a>
 
  > ### Autres documentations
-- <a href="../../assets/documentation/Entreprise/[MATERIEL] - Changement de PC.pdf"
+- <a href="../../assets/documentation/Entreprise/Installation et configurations de postes pour les utilisateurs.pdf"
 target="_blank">Installation et configurations de postes pour les utilisateurs</a>
-- <a href="../../assets/documentation/Entreprise/[MATERIEL] - Assistance Utilisateurs.pdf"
-target="_blank">Assistance aux utilisateurs</a>
+- <a href="../../assets/documentation/Entreprise/Support et assistance technique aux utilisateurs.pdf"
+target="_blank">Support et assistance technique aux utilisateurs</a>
