@@ -14,7 +14,7 @@ Dans ce cadre, en tant qu'étudiant en SISR, j'ai participé à la mise en place
 - <b><a href="https://github.com/users/flush286/projects/5/views/1"
 target="_blank">Lien du projet</a>
 
-- <a href="../../../assets/Projet-de-groupe.png"
+- <a href="../../../assets/projet-de-groupe-github.png"
 target="_blank">Gestion des Tâches</a></b>
 <!--
 > ### Schéma Réseaux
