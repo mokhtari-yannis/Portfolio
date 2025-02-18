@@ -1,32 +1,22 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Icon from '../components/Icon.astro';
 import ContactCTA from '../components/ContactCTA.astro';
 import Hero from '../components/Hero.astro';
-import { iconPaths } from '../components/IconPaths';
 
+const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1341351505986588692/0I6574jdD-PS6VshjdMJYAuC66BkrreIgPR7pOHpa9yAeF3B0tIazeq8Cu3kugiQ4j_7";
 ---
 
 <BaseLayout title="Contact | Yannis Mokhtari" description="Formulaire de contact | Yannis Mokhtari">
 	<div class="stack gap-20">
 		<main class="wrapper about">
-			<Hero
-				title="Contact"
-				tagline="Coordonnées"
-				
-			>
-			<img
-					width="800"
-					height="873"
-					src="../assets/Contact.webp"
-					alt="Contact"
-				/>
+			<Hero title="Contact" tagline="Coordonnées">
+				<img width="800" height="873" src="../assets/Contact.webp" alt="Contact" />
 			</Hero>
 
 			<section>
 				<h2 class="section-title">Formulaire de contact</h2>
 				<div class="content">
-					<form action="#" method="POST">
+					 <form id="contactForm">
 						<div class="form-group">
 						  <label for="name">Nom complet</label>
 						  <input type="text" id="name" name="name" placeholder="Votre nom *" required>
@@ -52,6 +42,48 @@ import { iconPaths } from '../components/IconPaths';
 
 		<ContactCTA />
 	</div>
+
+	<script>
+	document.addEventListener("DOMContentLoaded", function () {
+	    const form = document.getElementById("contactForm");
+
+	    form.addEventListener("submit", async function (event) {
+	        event.preventDefault(); // Empêche le rechargement de la page
+
+	        const name = document.getElementById("name").value.trim();
+	        const email = document.getElementById("email").value.trim();
+	        const message = document.getElementById("message").value.trim();
+
+	        if (!name || !email || !message) {
+	            alert("Tous les champs sont obligatoires.");
+	            return;
+	        }
+
+	        // Format du message envoyé à Discord
+	        const discordMessage = {
+	            content: `📩 **Nouveau message reçu !**\n\n👤 **Nom :** ${name}\n📧 **Email :** ${email}\n💬 **Message :**\n${message}`
+	        };
+
+	        try {
+	            const response = await fetch("https://discord.com/api/webhooks/1341351505986588692/0I6574jdD-PS6VshjdMJYAuC66BkrreIgPR7pOHpa9yAeF3B0tIazeq8Cu3kugiQ4j_7", {
+	                method: "POST",
+	                headers: { "Content-Type": "application/json" },
+	                body: JSON.stringify(discordMessage)
+	            });
+
+	            if (response.ok) {
+	                alert("Message envoyé avec succès !");
+	                form.reset();
+	            } else {
+	                alert("Erreur lors de l'envoi. Vérifiez votre connexion ou le webhook Discord.");
+	            }
+	        } catch (error) {
+	            console.error("Erreur lors de l'envoi :", error);
+	            alert("Une erreur est survenue. Réessayez plus tard.");
+	        }
+	    });
+	});
+	</script>
 </BaseLayout>
 
 <style>
@@ -111,10 +143,6 @@ import { iconPaths } from '../components/IconPaths';
 		}
 	}
 
-
-
-
-
 	.contact-container {
       background-color: white;
       padding: 20px;
@@ -132,10 +160,6 @@ import { iconPaths } from '../components/IconPaths';
 
     .form-group {
       margin-bottom: 15px;
-    }
-
-    label {
-
     }
 
     input[type="text"],

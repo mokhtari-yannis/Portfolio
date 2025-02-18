@@ -1,7 +1,7 @@
 ---
 title: Projet E6
 publishDate: 2024-02-02
-img: ../../assets/e6.webp
+img: ../../assets/e6.svg
 img_alt: E6
 description: |
   Voici, les services que j'ai mis en place dans cette infrastructure pour l'épreuvre E6.

@@ -11,6 +11,20 @@ tags:
 - GLPI
 ---
 
+> ### Présentation de l'entreprise
+<img
+					width="1553"
+					height="873"
+					src="../../assets/logo-bigben-connected.png"
+					alt="Logo Bigben Connected"
+				/>
+
+Lors de ma première année, j’ai effectué mon stage chez Bigben Connected, une entreprise spécialisée dans les accessoires pour smartphones et objets connectés. Appréciant l’environnement de travail et les missions confiées, j’ai poursuivi mon parcours en alternance dans le cadre de mon BTS SIO. Cette expérience m’a permis de développer mes compétences en support IT et administration, en assurant la gestion des incidents, le déploiement de solutions, et la maintenance des systèmes informatiques.
+<br>
+(<b><a href="https://www.bigben-connected.com/"
+target="_blank">Site Web de l'entreprise</a></b>)
+
+
 > ### Active Directory
 <img
 					width="1553"
@@ -18,6 +32,7 @@ tags:
 					src="../../assets/AD.jpg"
 					alt="Logo Windows Server AD"
 				/>
+
 Active Directory est la mise en œuvre par Microsoft des services d'annuaire LDAP pour les systèmes d'exploitation Windows.
 <br>
 (Source : <b><a href="https://fr.wikipedia.org/wiki/Active_Directory"
