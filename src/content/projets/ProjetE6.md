@@ -40,8 +40,8 @@ target="_blank">Proxmox Virtual Environnement</a></b> est une plateforme de virt
 (Source : <b><a href="https://fr.wikipedia.org/wiki/Proxmox_Virtual_Environnement"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../../assets/documentation/Installation et configuration d’un hyperviseur virtualisé avec Proxmox VE 8.2.pdf"
-target="_blank">Installation et configuration d’un hyperviseur virtualisé avec Proxmox VE 8.2</a>
+- <a href="../../../assets/documentation/Installation et configuration d’un hyperviseur avec Proxmox VE 8.2.pdf"
+target="_blank">Installation et configuration d’un hyperviseur avec Proxmox VE 8.2</a>
 
 <!--
 > ### Windows Serveur
