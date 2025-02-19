@@ -42,7 +42,7 @@ target="_blank">Documentation sur la réponse aux problématiques M2L</a>
 <img
 					width="1553"
 					height="873"
-					src="../../assets/e6.svg"
+					src="../../assets/e6.png"
 					alt="projet E6"
 				/>
 En savoir plus
