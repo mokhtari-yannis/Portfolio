@@ -96,8 +96,9 @@ target="_blank">GLPI</a></b> est un software libre de gestion des services infor
 (Source : <b><a href="https://fr.wikipedia.org/wiki/Gestionnaire_Libre_de_Parc_Informatique"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../../assets/documentation/Installation et configuration d’un outil d’inventaire et ticketing (GLPI).pdf"
-target="_blank">Installation et configuration d’un outil d’inventaire et ticketing (GLPI)</a>
+- <a href="../../../assets/documentation/Installation et configuration d’un outil d’inventaire et des incidents (GLPI).pdf"
+target="_blank">Installation et configuration d’un outil d’inventaire et des incidents
+(GLPI)</a>
 
 > ### iRedMail
 <img
