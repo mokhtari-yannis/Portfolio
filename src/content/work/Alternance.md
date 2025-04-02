@@ -86,7 +86,7 @@ PuTTY est un émulateur de terminal doublé d'un client pour les protocoles SSH,
 (Source : <b><a href="https://fr.wikipedia.org/wiki/PuTTY"
 target="_blank">Wikipédia</a></b>)
 
-- <a href="../../assets/documentation/Entreprise/Installation et brassage des prises réseau.pdf"
+- <a href="../../assets/documentation/Entreprise/Installation et brassage des prises réseaux.pdf"
 target="_blank">Installation et brassage des prises réseaux</a>
 
 > ### Canon
