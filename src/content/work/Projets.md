@@ -1,7 +1,7 @@
 ---
 title: Projets
 publishDate: 2024-02-02
-img: ../assets/projet.png
+img: ../assets/projets.png
 img_alt: Projet
 description: |
   Vous trouverez ci-joint mes divers projets que j'ai pu réaliser.
@@ -15,7 +15,7 @@ tags:
 <img
 					width="1553"
 					height="873"
-					src="../../assets/AP1.webp"
+					src="../../assets/ap1.png"
 					alt="AP1
 					"
 				/>
@@ -28,7 +28,7 @@ target="_blank">Documentation sur l'Entreprise Fictive</a>
 <img
 					width="1553"
 					height="873"
-					src="../../assets/AP2.webp"
+					src="../../assets/ap2.png"
 					alt="AP2"
 				/>
 - <a href="../../assets/documentation/AP-2 - BTS SIO.pdf"
@@ -42,7 +42,7 @@ target="_blank">Documentation sur la réponse aux problématiques M2L</a>
 <img
 					width="1553"
 					height="873"
-					src="../../assets/e6.png"
+					src="../../assets/Projet-E6.png"
 					alt="projet E6"
 				/>
 En savoir plus
