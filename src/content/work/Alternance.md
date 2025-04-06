@@ -99,7 +99,7 @@ target="_blank">Installation et brassage de câbles réseaux</a>
 > 
 Canon Inc, fondée en 1937, est une entreprise japonaise spécialisée dans l'imagerie, les appareils photo, les imprimantes et photocopieurs.
 <br>
-(Source : <b><a href="hhttps://fr.wikipedia.org/wiki/Canon_(entreprise)"
+(Source : <b><a href="https://fr.wikipedia.org/wiki/Canon_(entreprise)"
 target="_blank">Wikipédia</a></b>)
 
 - <a href="../../assets/documentation/Entreprise/Administration et gestion des configurations des imprimantes réseau.pdf"

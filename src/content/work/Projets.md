@@ -20,7 +20,7 @@ tags:
 					"
 				/>
 - <a href="../../assets/documentation/AP-1.pdf"
-target="_blank">Documentation sur l'Entreprise Fictive</a>
+target="_blank">Création et simulation d’une entreprise virtuelle (AP1)</a>
 
 <br>
 
@@ -32,7 +32,7 @@ target="_blank">Documentation sur l'Entreprise Fictive</a>
 					alt="AP2"
 				/>
 - <a href="../../assets/documentation/AP-2 - BTS SIO.pdf"
-target="_blank">Documentation sur la réponse aux problématiques M2L</a>
+target="_blank">Analyse et résolution des problématiques de la M2L (AP2)</a>
 
 <br>
 
