@@ -23,10 +23,10 @@ tags:
 - <b><a href="https://app.asana.com/1/1210171411779306/project/1210171261823352/list/1210171365385295"
 target="_blank">Lien du projet</a>
 
-- <a href="../../../assets/AP1-Gestion-projet.png"
+- <a href="../../assets/AP1-Gestion-projet.png"
 target="_blank">Gestion des Tâches</a></b>
 
-- <b><a href="../../../assets/AP1-diagramme-de-gantt.png"
+- <b><a href="../../assets/AP1-diagramme-de-gantt.png"
 target="_blank">Diagramme de Gantt</a></b>
 
 <br>
@@ -47,10 +47,10 @@ target="_blank">Création et simulation d’une entreprise virtuelle (AP1)</a>
 - <b><a href="https://app.asana.com/1/1210171411779306/project/1210172016024529/list/1210171955072518"
 target="_blank">Lien du projet</a>
 
-- <a href="../../../assets/projet-de-groupe-github.png"
+- <a href="../../assets/AP2-Gestion-projet.png"
 target="_blank">Gestion des Tâches</a></b>
 
-- <b><a href="../../../assets/AP2-diagramme-de-gantt.png"
+- <b><a href="../../assets/AP2-diagramme-de-gantt.png"
 target="_blank">Diagramme de Gantt</a></b>
 
 
