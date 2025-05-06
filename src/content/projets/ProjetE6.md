@@ -16,6 +16,12 @@ target="_blank">Lien du projet</a>
 
 - <a href="../../../assets/projet-de-groupe-github.png"
 target="_blank">Gestion des Tâches</a></b>
+
+- <b><a href="../../../assets/schéma-réseau.png"
+target="_blank">Diagramme de Gantt</a></b>
+
+- <b><a href="../../../assets/schéma-réseau.png"
+target="_blank">Schéma réseau</a></b>
 <!--
 > ### Schéma Réseaux
 <img
