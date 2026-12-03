@@ -25,39 +25,61 @@ const projects = (await getCollection('work'))
   )
   .slice(0, 4);
 
-// Full Astro Component Syntax:
-// https://docs.astro.build/basics/astro-components/
+const baseUrl = import.meta.env.PUBLIC_BASE_URL || '/';
+
+/** Accès rapides vers les pages utiles au jury de l'épreuve E5 */
+const quickLinks: { title: string; text: string; href: string }[] = [
+	{ title: 'Tableau des compétences', text: 'Mes réalisations reliées aux 6 compétences du bloc E5.', href: `${baseUrl}competences/` },
+	{ title: 'Réalisations', text: 'Projets de formation, stage et alternance chez Bigben Connected.', href: `${baseUrl}realisations/` },
+	{ title: 'Veille technologique', text: 'Sujet : la sécurité dans le cloud, outils et sources.', href: `${baseUrl}veilletechno/` },
+	{ title: 'Profil & CV', text: 'Parcours, expériences et CV à télécharger.', href: `${baseUrl}profil/` },
+];
 ---
 
-<script>
-
-const baseUrl = import.meta.env.PUBLIC_BASE_URL
-
-console.log(baseUrl)
-</script>
 <BaseLayout>
 	<div class="stack gap-20 lg:gap-48">
 		<div class="wrapper stack gap-8 lg:gap-20">
 			<header class="hero">
 				<Hero
 					title="Bonjour, je m'appelle Yannis MOKHTARI"
-					tagline="Bienvenue sur mon portfolio !"
+					tagline="Portfolio de mon BTS SIO option SISR, préparé en alternance en support et administration systèmes."
 					align="start"
 				>
 					<div class="roles">
-						<Pill><Icon icon="student-logo" size="1.33em" />Étudiant</Pill>
-						<Pill><Icon icon="user-logo" size="1.33em" /> Utilisateur</Pill>
-						<Pill><Icon icon="terminal-window" size="1.33em" /> Terminal</Pill>
+						<Pill><Icon icon="student-logo" size="1.33em" /> BTS SIO SISR</Pill>
+						<Pill><Icon icon="user-logo" size="1.33em" /> Support IT</Pill>
+						<Pill><Icon icon="terminal-window" size="1.33em" /> Systèmes &amp; réseaux</Pill>
 					</div>
 				</Hero>
 
 				<img
-					alt="Yannis_photo"
+					alt="Photo de Yannis MOKHTARI"
 					width="480"
 					height="620"
 					src="./assets/Yannis.jpg"
 				/>
 			</header>
+
+			<Skills />
+
+			<section class="section">
+				<header class="section-header stack gap-2 lg:gap-4">
+					<h3>Accès rapide</h3>
+					<p>Les pages à consulter pour suivre mon parcours de professionnalisation.</p>
+				</header>
+				<ul class="gallery quick-links">
+					{
+						quickLinks.map((link) => (
+							<li>
+								<a class="mention-card quick-card" href={link.href}>
+									<strong>{link.title}</strong>
+									<span>{link.text}</span>
+								</a>
+							</li>
+						))
+					}
+				</ul>
+			</section>
 		</div>
 
 		<ContactCTA />
@@ -201,7 +223,35 @@ console.log(baseUrl)
 		box-shadow: var(--shadow-sm);
 	}
 
+	.quick-links {
+		display: grid;
+		gap: 1rem;
+		list-style: none;
+		padding: 0;
+	}
+
+	.quick-card {
+		flex-direction: column;
+		gap: 0.5rem;
+		padding: 1rem;
+		text-decoration: none;
+	}
+
+	.quick-card strong {
+		color: var(--gray-0);
+		font-size: var(--text-lg);
+	}
+
+	.quick-card:hover,
+	.quick-card:focus {
+		border-color: var(--accent-regular);
+	}
+
 	@media (min-width: 50em) {
+		.quick-links {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
 		.mention-card {
 			border-radius: 1.5rem;
 			height: 9.5rem;

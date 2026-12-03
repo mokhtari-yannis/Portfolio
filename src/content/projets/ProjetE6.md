@@ -4,12 +4,32 @@ publishDate: 2024-02-02
 img: ../../assets/Projet-E6.png
 img_alt: E6
 description: |
-  Voici, les services que j'ai mis en place dans cette infrastructure pour l'épreuvre E6.
+  Voici, les services que j'ai mis en place dans cette infrastructure pour l'épreuve E6.
   
 ---
 L'épreuve E6 du BTS SIO, options SISR et SLAM, est un projet réalisé en groupe qui consiste à concevoir, mettre en place et optimiser une solution informatique répondant aux besoins d'une entreprise.
 
 Dans ce cadre, en tant qu'étudiant en SISR, j'ai participé à la mise en place de services tels que GLPI (gestion des ressources informatiques et du support technique) et iRedMail (solution de messagerie sécurisée) dans un serveur sous ProxMox.
+
+> ### Fiche descriptive
+
+| Rubrique | Détail |
+|---|---|
+| **Contexte** | La M2L (Maison des Ligues de Lorraine) souhaite centraliser ses services informatiques sur une infrastructure virtualisée. |
+| **Besoin** | Héberger sur un même serveur un outil d'inventaire et de ticketing, ainsi qu'une messagerie interne et externe. |
+| **Organisation** | Projet de groupe (option SISR), suivi des tâches sur GitHub Projects et planification avec un diagramme de Gantt. |
+| **Environnement** | Hyperviseur Proxmox VE 8.2, machine virtuelle Debian 12 pour GLPI, machine virtuelle Ubuntu Server pour iRedMail. |
+| **Ma contribution** | Installation de l'hyperviseur Proxmox, déploiement et configuration de GLPI (avec le plugin FusionInventory et la correction des alertes de sécurité), participation à l'installation du serveur iRedMail. |
+| **Résultat** | Un serveur Proxmox qui héberge les services GLPI et iRedMail, accessibles depuis leurs interfaces web et documentés pas à pas. |
+| **Compétences SISR** | Concevoir une solution d'infrastructure réseau ; installer, tester et déployer une solution d'infrastructure réseau ; exploiter, dépanner et superviser une infrastructure réseau. |
+
+| Étape | Période |
+|---|---|
+| Installation de l'hyperviseur Proxmox VE 8.2 | du 30/09/24 au 14/10/24 |
+| Déploiement de GLPI | du 28/10/24 au 04/11/24 |
+| Déploiement du serveur de messagerie iRedMail | du 09/12/24 au 06/01/25 |
+
+> ### Documents du projet
 
 - <b><a href="https://github.com/users/flush286/projects/5/views/1"
 target="_blank">Lien du projet</a>

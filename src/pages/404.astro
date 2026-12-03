@@ -1,8 +1,12 @@
 ---
 import Hero from '../components/Hero.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const baseUrl = import.meta.env.PUBLIC_BASE_URL || '/';
 ---
 
-<BaseLayout title="Not Found" description="404 Error — this page was not found">
-	<Hero title="Page Not Found" tagline="Not found" />
+<BaseLayout title="Page introuvable | Yannis Mokhtari" description="Erreur 404 : cette page n'existe pas">
+	<Hero title="Page introuvable" tagline="Cette page n'existe pas ou a été déplacée.">
+		<a href={baseUrl}>Retour à l'accueil</a>
+	</Hero>
 </BaseLayout>

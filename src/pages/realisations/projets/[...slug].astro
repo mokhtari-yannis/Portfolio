@@ -105,6 +105,31 @@ const baseUrl = import.meta.env.PUBLIC_BASE_URL;
 		margin: 1.5rem 0;
 	}
 
+	.content :global(table) {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--text-base);
+		color: var(--gray-200);
+	}
+
+	.content :global(th),
+	.content :global(td) {
+		padding: 0.75rem;
+		border: 1px solid var(--gray-800);
+		text-align: left;
+		vertical-align: top;
+	}
+
+	.content :global(thead th) {
+		color: var(--gray-0);
+		background: var(--gray-999_40);
+	}
+
+	.content :global(td strong) {
+		color: var(--gray-0);
+		white-space: nowrap;
+	}
+
 	.content :global(img) {
 		border-radius: 1.5rem;
 		box-shadow: var(--shadow-sm);
