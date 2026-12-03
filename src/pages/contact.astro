@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactCTA from '../components/ContactCTA.astro';
 import Hero from '../components/Hero.astro';
 
-const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1374807519293214851/BGFUktV4_TUDj5Fx1dt5Ol8LguXGO1jmP0MOCe3tadN6pNpePgIngEh1FkkpgZ-fTLn2";
 ---
 
 <BaseLayout title="Contact | Yannis Mokhtari" description="Formulaire de contact | Yannis Mokhtari">
@@ -34,6 +33,7 @@ const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/137480751929321485
 						
 						<div class="form-group">
 						  <button type="submit">Envoyer le formulaire</button>
+						  <p class="form-note">Le bouton ouvre votre messagerie avec le message pré-rempli. Vous pouvez aussi m'écrire directement à <a href="mailto:y.mokhtari1@outlook.com">y.mokhtari1@outlook.com</a> ou sur <a href="https://fr.linkedin.com/in/yannis-mokhtari-a24339299" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
 						</div>
 					  </form>
 				</div>
@@ -44,49 +44,33 @@ const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/137480751929321485
 	</div>
 
 	<script>
-	document.addEventListener("DOMContentLoaded", function () {
-	    const form = document.getElementById("contactForm");
+	// Le formulaire ouvre la messagerie du visiteur avec le message pré-rempli.
+	// Aucune clé ni webhook n'est exposé dans le code du site.
+	const CONTACT_EMAIL = 'y.mokhtari1@outlook.com';
 
-	    form.addEventListener("submit", async function (event) {
-	        event.preventDefault(); // Empêche le rechargement de la page
+	const form = document.getElementById('contactForm') as HTMLFormElement | null;
+	form?.addEventListener('submit', (event) => {
+		event.preventDefault();
+		const data = new FormData(form);
+		const name = String(data.get('name') ?? '').trim();
+		const email = String(data.get('email') ?? '').trim();
+		const message = String(data.get('message') ?? '').trim();
+		if (!name || !email || !message) return;
 
-	        const name = document.getElementById("name").value.trim();
-	        const email = document.getElementById("email").value.trim();
-	        const message = document.getElementById("message").value.trim();
-
-	        if (!name || !email || !message) {
-	            alert("Tous les champs sont obligatoires.");
-	            return;
-	        }
-
-	        // Format du message envoyé à Discord
-	        const discordMessage = {
-	            content: `📩 **Nouveau message reçu !**\n\n👤 **Nom :** ${name}\n📧 **Email :** ${email}\n💬 **Message :**\n${message}`
-	        };
-
-	        try {
-	            const response = await fetch("https://discord.com/api/webhooks/1374807519293214851/BGFUktV4_TUDj5Fx1dt5Ol8LguXGO1jmP0MOCe3tadN6pNpePgIngEh1FkkpgZ-fTLn2", {
-	                method: "POST",
-	                headers: { "Content-Type": "application/json" },
-	                body: JSON.stringify(discordMessage)
-	            });
-
-	            if (response.ok) {
-	                alert("Message envoyé avec succès !");
-	                form.reset();
-	            } else {
-	                alert("Erreur lors de l'envoi. Vérifiez votre connexion ou le webhook Discord.");
-	            }
-	        } catch (error) {
-	            console.error("Erreur lors de l'envoi :", error);
-	            alert("Une erreur est survenue. Réessayez plus tard.");
-	        }
-	    });
+		const subject = `Contact portfolio : ${name}`;
+		const body = `${message}\n\n${name}\n${email}`;
+		window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 	});
 	</script>
 </BaseLayout>
 
 <style>
+	.form-note {
+		margin-top: 1rem;
+		font-size: var(--text-sm);
+		color: var(--gray-400);
+	}
+
 	.about {
 		display: flex;
 		flex-direction: column;

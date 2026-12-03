@@ -1,0 +1,246 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactCTA from '../components/ContactCTA.astro';
+import Hero from '../components/Hero.astro';
+import Icon from '../components/Icon.astro';
+
+const baseUrl = import.meta.env.PUBLIC_BASE_URL || '/';
+const doc = (path: string) => encodeURI(`${baseUrl}assets/documentation/${path}`);
+
+/** Les 6 compétences du bloc E5 « Support et mise à disposition de services informatiques » */
+const competences = [
+	{ id: 'patrimoine', label: 'Gérer le patrimoine informatique' },
+	{ id: 'incidents', label: 'Répondre aux incidents et aux demandes d’assistance et d’évolution' },
+	{ id: 'presence', label: 'Développer la présence en ligne de l’organisation' },
+	{ id: 'projet', label: 'Travailler en mode projet' },
+	{ id: 'service', label: 'Mettre à disposition des utilisateurs un service informatique' },
+	{ id: 'devpro', label: 'Organiser son développement professionnel' },
+] as const;
+
+type CompetenceId = (typeof competences)[number]['id'];
+
+interface Realisation {
+	title: string;
+	period: string;
+	href: string;
+	external?: boolean;
+	covers: CompetenceId[];
+}
+
+/** Repris du tableau de synthèse E5 (session 2025) */
+const groups: { title: string; items: Realisation[] }[] = [
+	{
+		title: 'Réalisations en cours de formation',
+		items: [
+			{ title: 'Création et simulation d’une entreprise virtuelle (AP1)', period: '05/10/23 au 07/12/23', href: doc('AP-1.pdf'), covers: ['presence', 'projet'] },
+			{ title: 'Analyse et résolution des problématiques de la M2L (AP2)', period: '12/02/24 au 16/05/24', href: doc('AP-2 - BTS SIO.pdf'), covers: ['projet'] },
+			{ title: 'Installation et configuration d’un hyperviseur avec Proxmox VE 8.2', period: '30/09/24 au 14/10/24', href: doc('Installation et configuration d’un hyperviseur avec Proxmox VE 8.2.pdf'), covers: ['patrimoine', 'service'] },
+			{ title: 'Installation et configuration d’un outil d’inventaire et des incidents (GLPI)', period: '28/10/24 au 04/11/24', href: doc('Installation et configuration d’un outil d’inventaire et des incidents (GLPI).pdf'), covers: ['incidents', 'service'] },
+			{ title: 'Installation et configuration d’un serveur de messagerie (iRedMail)', period: '09/12/24 au 06/01/25', href: doc('Installation et configuration d’un serveur de messagerie (IredMail).pdf'), covers: ['patrimoine', 'projet', 'service'] },
+			{ title: 'Mise en place des outils de veille technologique (Feedly, Google Alerts)', period: '19/10/24 au 02/11/24', href: doc('Mise en place des outils de veille technologique (Feedly, Google Alerts).pdf'), covers: ['devpro'] },
+			{ title: 'Création d’un profil LinkedIn', period: '27/10/23 au 29/10/23', href: 'https://fr.linkedin.com/in/yannis-mokhtari-a24339299', external: true, covers: ['devpro'] },
+		],
+	},
+	{
+		title: 'Réalisations en milieu professionnel (1re année, stage)',
+		items: [
+			{ title: 'Installation et configuration de postes pour les utilisateurs', period: '27/05/24 au 05/07/24', href: doc('Entreprise/Installation et configurations de postes pour les utilisateurs.pdf'), covers: ['patrimoine'] },
+			{ title: 'Déploiement automatisé de logiciels via GPO (Group Policy Object)', period: '27/05/24 au 05/07/24', href: doc('Entreprise/Déploiement automatisé de logiciels via GPO (Group Policy Object).pdf'), covers: ['patrimoine', 'service'] },
+			{ title: 'Mise à jour et configuration de GLPI avec automatisation via cron', period: '27/05/24 au 05/07/24', href: doc('Entreprise/Mise à Jour et Configuration de GLPI avec automatisation via cron.pdf'), covers: ['projet', 'service'] },
+		],
+	},
+	{
+		title: 'Réalisations en milieu professionnel (2e année, alternance)',
+		items: [
+			{ title: 'Administration et gestion des comptes utilisateurs dans Active Directory', period: '02/09/24 au 18/07/25', href: doc('Entreprise/Administration et gestion des comptes utilisateurs dans Active Directory.pdf'), covers: ['patrimoine', 'incidents'] },
+			{ title: 'Support et assistance technique aux utilisateurs', period: '02/09/24 au 18/07/25', href: doc('Entreprise/Support et assistance technique aux utilisateurs.pdf'), covers: ['patrimoine', 'incidents'] },
+			{ title: 'Installation et brassage de câbles réseaux', period: '02/09/24 au 18/07/25', href: doc('Entreprise/Installation et brassage de câbles réseaux.pdf'), covers: ['patrimoine'] },
+			{ title: 'Administration et gestion des configurations des imprimantes réseau', period: '02/09/24 au 18/07/25', href: doc('Entreprise/Administration et gestion des configurations des imprimantes réseau.pdf'), covers: ['patrimoine', 'service'] },
+		],
+	},
+];
+
+const allItems = groups.flatMap((g) => g.items);
+const coverage = competences.map((c) => ({
+	...c,
+	count: allItems.filter((r) => r.covers.includes(c.id)).length,
+}));
+
+const tableauPdf = encodeURI(`${baseUrl}assets/- Tableau de synthèse - MOKHTARI Yannis - Epreuve E5 - BTS SIO 2025.pdf`);
+---
+
+<BaseLayout
+	title="Compétences E5 | Yannis Mokhtari"
+	description="Mes réalisations professionnelles reliées aux compétences du bloc E5 du BTS SIO"
+>
+	<div class="stack gap-20">
+		<main class="wrapper stack gap-8">
+			<Hero
+				title="Tableau des compétences"
+				tagline="Chaque réalisation de mon portfolio, reliée aux compétences du bloc « Support et mise à disposition de services informatiques » (épreuve E5)."
+				align="start"
+			/>
+
+			<p class="intro">
+				<Icon icon="pdf-logo" size="1.33em" />
+				<a href={tableauPdf} target="_blank" rel="noreferrer">Télécharger mon tableau de synthèse officiel (PDF)</a>
+			</p>
+
+			<section class="coverage" aria-label="Couverture des compétences">
+				{
+					coverage.map((c) => (
+						<div class="coverage-card">
+							<span class="count">{c.count}</span>
+							<span>{c.label}</span>
+						</div>
+					))
+				}
+			</section>
+
+			<div class="table-wrapper">
+				<table>
+					<thead>
+						<tr>
+							<th scope="col" class="col-title">Réalisation</th>
+							<th scope="col">Période</th>
+							{competences.map((c) => <th scope="col" class="col-comp">{c.label}</th>)}
+						</tr>
+					</thead>
+					{
+						groups.map((group) => (
+							<tbody>
+								<tr class="group-row">
+									<th scope="rowgroup" colspan={competences.length + 2}>{group.title}</th>
+								</tr>
+								{group.items.map((r) => (
+									<tr>
+										<th scope="row" class="col-title">
+											<a href={r.href} target="_blank" rel="noreferrer">{r.title}</a>
+										</th>
+										<td class="period">{r.period}</td>
+										{competences.map((c) => (
+											<td class="check">
+												{r.covers.includes(c.id) ? (
+													<span aria-label="compétence mobilisée">✔</span>
+												) : (
+													<span class="sr-only">non</span>
+												)}
+											</td>
+										))}
+									</tr>
+								))}
+							</tbody>
+						))
+					}
+				</table>
+			</div>
+			<p class="hint">Cliquez sur une réalisation pour ouvrir sa documentation. Sur téléphone, faites défiler le tableau vers la droite.</p>
+		</main>
+		<ContactCTA />
+	</div>
+</BaseLayout>
+
+<style>
+	.intro {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: var(--text-lg);
+		color: var(--gray-200);
+	}
+
+	.coverage {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+		gap: 1rem;
+	}
+
+	.coverage-card {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		padding: 1rem 1.25rem;
+		border: 1px solid var(--gray-800);
+		border-radius: 1rem;
+		background: var(--gradient-subtle);
+		color: var(--gray-200);
+		box-shadow: var(--shadow-sm);
+	}
+
+	.count {
+		font-size: var(--text-3xl);
+		font-weight: 600;
+		color: var(--accent-regular);
+		min-width: 2ch;
+		text-align: center;
+	}
+
+	.table-wrapper {
+		overflow-x: auto;
+		border: 1px solid var(--gray-800);
+		border-radius: 1rem;
+	}
+
+	table {
+		width: 100%;
+		min-width: 60rem;
+		border-collapse: collapse;
+		color: var(--gray-200);
+		font-size: var(--text-sm);
+	}
+
+	th,
+	td {
+		padding: 0.75rem;
+		border-bottom: 1px solid var(--gray-800);
+		vertical-align: middle;
+	}
+
+	thead th {
+		color: var(--gray-0);
+		text-align: center;
+		background: var(--gray-999_40);
+	}
+
+	.col-title {
+		text-align: left;
+		min-width: 18rem;
+		font-weight: 400;
+	}
+
+	thead .col-title {
+		font-weight: 700;
+	}
+
+	.col-comp {
+		width: 8rem;
+	}
+
+	.group-row th {
+		text-align: left;
+		color: var(--accent-regular);
+		background: var(--gray-999_40);
+	}
+
+	.period {
+		white-space: nowrap;
+		text-align: center;
+	}
+
+	.check {
+		text-align: center;
+		color: var(--accent-regular);
+		font-size: var(--text-lg);
+	}
+
+	table a {
+		color: var(--gray-0);
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+	}
+
+	.hint {
+		color: var(--gray-400);
+		font-size: var(--text-sm);
+	}
+</style>
